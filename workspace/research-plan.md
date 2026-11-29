@@ -93,3 +93,11 @@ Six pipeline stages. Every model family is mapped to a stage, and each stage has
 | Comparing 3DGS FPS at different resolutions | Resolution column mandatory; state whether stereo |
 | VLM latency framed as end-to-end when sources report token rates | Show the conversion arithmetic and label it derived |
 | Thin evidence for education/retail/automotive | Lower claim strength; explicit `[UNVERIFIED]` rather than borrowed numbers |
+
+## 8. Model training follow-up
+
+The [training follow-up](../reports/model-training-and-optimization.md) extends RQ1, RQ3, RQ4 and RQ5.
+It traces how each candidate was trained, which newer approaches address an AR workload, and how to
+test training and deployment settings separately. The proposed first experiment uses indoor
+video see-through occlusion on one headset and measures quality, temporal stability and device cost
+on held-out clips. Streaming geometry and gesture-aware assistance are additional candidate tests.

@@ -85,3 +85,15 @@ OnePlus 12 [R71]) which is the closest published analogue.
 **Resolution:** Report the phone measurement as an analogue with its device named; mark headset
 sustained-power figures `[UNVERIFIED]`. Do not convert phone watts into headset budgets.
 **Decided by:** agent-systems, accepted by agent-reviewer.
+
+---
+
+## Follow-up — Source-version discrepancies
+
+**DPV-SLAM, EuRoC monocular average ATE.** Table 3 in the v1 author preprint gives 0.024 m [R13]. Table 3 in the ECCV proceedings gives 0.023 m [R73]. Use the proceedings figure when citing the published result. Both versions give 50 FPS and 5.0G GPU memory for DPV-SLAM in this comparison. [Author preprint](https://arxiv.org/html/2408.01654v1), [ECCV proceedings](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00272.pdf).
+
+**Nanomind, on-demand prototype runtime.** The ICLR landing-page abstract gives nearly 20.8 h. The proceedings PDF abstract and §4.4 give nearly 18.8 h [R80]. Cite the PDF for the low-duty-cycle estimate and retain the landing-page discrepancy when tracing the source. [ICLR abstract page](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b20260e3e1bd7ea108831925d65ce0a6-Abstract-Conference.html), [ICLR proceedings PDF](https://proceedings.iclr.cc/paper_files/paper/2026/file/b20260e3e1bd7ea108831925d65ce0a6-Paper-Conference.pdf).
+
+**HINT, aggregate accuracy gain in the abstracts.** The CVF landing page says 6.6% over InternVL3-14B. The conference PDF abstract says 5.4% and its Table 1 gives 62.7% versus 68.1% across six tasks. The training follow-up uses the separate 8B comparison in Table 2. [CVF landing page](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Do_You_See_What_I_Am_Pointing_At_Gesture-Based_Egocentric_CVPR_2026_paper.html), [CVPR proceedings PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Choi_Do_You_See_What_I_Am_Pointing_At_Gesture-Based_Egocentric_CVPR_2026_paper.pdf).
+
+**EdgeTAM, training membership.** The CVPR training sections list DAVIS, MOSE and YouTubeVOS, while the video object segmentation section describes them as zero-shot evaluations. The author manuscript's Table 5b lists the datasets in the training mixture. The training follow-up relies on the SA-V ablation and leaves the other datasets' zero-shot status unresolved. [CVPR proceedings PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhou_EdgeTAM_On-Device_Track_Anything_Model_CVPR_2025_paper.pdf), [Author manuscript](https://arxiv.org/html/2501.07256v1).

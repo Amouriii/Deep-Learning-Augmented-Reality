@@ -7,6 +7,9 @@ wait on.
 
 ---
 
+For the indoor AR application, start with native tracking and depth, then evaluate the named learned
+depth and object-mask candidates against the headset's quality and performance requirements. [AR model architecture decision](ar-model-architecture-decision.md)
+
 ## The one-paragraph answer
 
 Deep learning has already won the *understanding* layer of AR — detection, segmentation, depth,

@@ -8,13 +8,16 @@ where it still fails.
 
 | Document | What it is |
 |---|---|
+| [AR model architecture decision](reports/ar-model-architecture-decision.md) | Recommended build, trainable checkpoints, alternatives and on-headset selection rules |
 | [`reports/dl-in-ar-deep-research.md`](reports/dl-in-ar-deep-research.md) | **Full report** — taxonomy, quantitative comparisons, system trade-offs, bottlenecks, roadmap |
 | [`reports/executive-summary.md`](reports/executive-summary.md) | One-page synthesis for technical leadership |
-| [`reports/references.md`](reports/references.md) | 72 verified sources, deduplicated, with tiers and fetch dates |
+| [`reports/model-training-and-optimization.md`](reports/model-training-and-optimization.md) | Training recipes, newer model approaches, parameter trade-offs and a proposed headset experiment |
+| [`reports/references.md`](reports/references.md) | Sources for the survey and follow-ups, with evidence tiers and fetch dates |
 
 ## Start here
 
 - **New to the repo?** `AGENTS.md` — roster, rules, workflow graph.
+- **Using the headline figures?** Read the [first source checks](reports/primary-source-follow-up.md) for corrections and measurement context.
 - **Reviewing the research?** `workspace/research-plan.md` for scope, then `workspace/reviews/review-summary.md` for what was challenged.
 - **Checking a number?** `workspace/evidence/` maps every claim to value, unit, hardware and source.
 

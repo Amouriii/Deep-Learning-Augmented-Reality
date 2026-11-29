@@ -26,3 +26,14 @@ Chronological. One row per artifact transfer. Chat is never the record.
 | 20 | 2026-11-29T15:15 | agent-systems | agent-reviewer | `03-edge-systems.md` rev.2 | PASS | all 3 findings closed |
 | 21 | 2026-11-29T15:20 | agent-reviewer | agent-orchestrator | `workspace/reviews/review-summary.md` | Phase 3 closed | 4/4 sections shippable |
 | 22 | 2026-11-29T15:45 | agent-orchestrator | user | `reports/dl-in-ar-deep-research.md`, `reports/executive-summary.md`, `reports/references.md`, `README.md`, `workspace/STATUS.md` | delivered | assumptions A1–A4 restated in report §1.3 |
+
+## Follow-up session
+
+| # | Time (UTC) | From | To | Artifact | State | Open questions |
+|---|---|---|---|---|---|---|
+| 23 | 2026-11-29T14:33 | agent-reviewer | agent-orchestrator | `workspace/reviews/review-follow-up-inference.md` | REVISE | Update the scope of inference claims in the baseline summary |
+| 24 | 2026-11-29T14:33 | agent-orchestrator | user | `guidelines/skills-manifest.md`, `reports/primary-source-follow-up.md` | first pass delivered | Draft and synthesis updates tracked as F1-04 |
+| 25 | 2026-11-29T15:20 | agent-reviewer | agent-orchestrator | `workspace/reviews/review-model-training.md` | PASS_WITH_NOTES (4.35/5) | Pilot calibration split, geometry metric context and coverage limits recorded |
+| 26 | 2026-11-29T15:20 | agent-orchestrator | user | `reports/model-training-and-optimization.md` | training research delivered | Headset experiment and sustained device measurements remain proposed |
+| 27 | 2026-11-29T16:26 | agent-reviewer | agent-orchestrator | `workspace/reviews/review-architecture-decision.md` | PASS_WITH_NOTES (4.45/5) | Record app-specific acceptance thresholds before headset trials |
+| 28 | 2026-11-29T16:26 | agent-orchestrator | user | `reports/ar-model-architecture-decision.md` | architecture decision delivered | Final export selection depends on headset measurements |

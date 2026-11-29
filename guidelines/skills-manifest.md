@@ -1,9 +1,8 @@
 # Skills Manifest
 
 Discovered at `/Users/ONouh/.agents/skills/` on 2026-11-29.
-Inventory: **218 entries**, of which **123** contain a `SKILL.md` definition (the remainder are
-asset-only or empty directories, e.g. `token-optimizer/` has no `SKILL.md` and is therefore
-**not** assignable).
+Current inventory: **218 visible entries**, each with a `SKILL.md`. All **13 distinct skills** in
+the assignment table resolve at the listed paths.
 
 Several entries are symlinks into `/Users/ONouh/.orchestra/skills/<category>/<name>`. The
 `/Users/ONouh/.agents/skills/...` path resolves correctly and is the path agents must use.
@@ -52,7 +51,7 @@ Several entries are symlinks into `/Users/ONouh/.orchestra/skills/<category>/<na
 |---|---|
 | `ml-training-recipes`, `deepspeed`, `trl-fine-tuning`, `unsloth`, `vllm` | Training/serving engineering; the deliverable is an analysis, not a trained model |
 | `frontend-design`, `landing-page-design`, `animate*`, `gestures` | No UI artifact in scope |
-| `token-optimizer` | Empty directory — no `SKILL.md`; not invocable |
+| `token-optimizer` | Absent from the current installation |
 | `security-audit`, `test-driven-development` | No executable code in this repository |
 
 ## 4. Invocation contract

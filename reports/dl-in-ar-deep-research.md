@@ -17,6 +17,11 @@ An engineering-oriented technical survey of how deep learning is used across the
 what each use costs in latency, memory and power, and where it still fails. It is written for
 someone who has to decide what runs on the device, what runs at the edge, and what is not ready.
 
+For training data, model adaptation, recent architectures and deployment parameter choices, see the
+[model training follow-up](model-training-and-optimization.md).
+For the recommended application stack and the first models to train, see the
+[AR architecture decision](ar-model-architecture-decision.md).
+
 ### 1.2 Assumptions (override any of these and parts of the conclusion change)
 
 | ID | Assumption | Why it was chosen | Effect if reversed |

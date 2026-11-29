@@ -73,14 +73,14 @@ All sources fetched **2026-11-29**. Deduplicated: each URL appears once. Tier fo
 |---|---|---|---|---|---|
 | R33 | *Apple Vision Pro — Technical Specifications* | Apple | 2024 | 1 | https://www.apple.com/apple-vision-pro/specs |
 | R34 | Björk. *Apple Vision Pro Benchmark Test 1: See-Through Latency, Photon-to-Photon* | OptoFidelity | 2024 | 3 | https://www.optofidelity.com/insights/blogs/apple-vision-pro-benchmark-test-1-see-through-latency-photon-to-photon |
-| R35 | *3GPP TR 26.928: Extended Reality (XR) in 5G*, v16.1.0 §6.2.4.1 | ETSI / 3GPP | 2021 | 1 | https://www.etsi.org/deliver/etsi_tr/126900_126999/126928/16.01.00_60/tr_126928v160100p.pdf |
+| R35 | *3GPP TR 26.928: Extended Reality (XR) in 5G*, v16.1.0 §§4.2.1–4.2.2 | ETSI / 3GPP | 2021 | 1 | https://www.etsi.org/deliver/etsi_tr/126900_126999/126928/16.01.00_60/tr_126928v160100p.pdf |
 | R36 | *Passthrough Camera API overview* (capture latency table) | Meta Horizon OS Developers | 2025 | 1 | https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-pca-overview |
 | R37 | *Device comparison (Meta Quest)* | Meta Horizon OS Developers | 2025 | 1 | https://developers.meta.com/horizon/resources/compare-devices |
 | R38 | *Snapdragon XR2 Gen 2 Platform Product Brief* | Qualcomm | 2024 | 1 | https://docs.qualcomm.com/bundle/publicresource/87-73689-1_REV_A_Snapdragon_XR2_Gen_2_Platform_Product_Brief.pdf |
 | R39 | *Snapdragon AR1 Gen 1 Platform Product Brief* | Qualcomm | 2025 | 1 | https://docs.qualcomm.com/doc/87-86507-1/87-86507-1_REV_A_Snapdragon_AR1_Gen_1_Platform_Product_Brief.pdf |
 | R40 | *Snapdragon AR2 Gen 1 Platform Product Brief* | Qualcomm | 2025 | 1 | https://docs.qualcomm.com/doc/87-61722-2/87-61722-2_REV_A_Snapdragon_AR2_Gen_1_Platform_Product_Brief.pdf |
 | R41 | *XREAL One Pro* product specifications | XREAL (vendor marketing) | 2025 | 4 | https://us.shop.xreal.com/products/xreal-one-pro |
-| R66 | Niehorster et al. *Measuring motion-to-photon latency for sensorimotor experiments with virtual reality systems* | Behavior Research Methods, DOI 10.3758/s13428-022-01983-5 | 2022 | 1 | https://link.springer.com/article/10.3758/s13428-022-01983-5 |
+| R66 | Warburton, Mon-Williams, Mushtaq, Morehead. *Measuring motion-to-photon latency for sensorimotor experiments with virtual reality systems* | Behavior Research Methods 55, 3658–3678, DOI 10.3758/s13428-022-01983-5 | 2023 (online 2022) | 1 | https://link.springer.com/article/10.3758/s13428-022-01983-5 |
 | R67 | Stauffert, Niebling, Latoschik. *Latency and Cybersickness: Impact, Causes, and Measures. A Review* | Frontiers in Virtual Reality | 2020 | 2 | https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2020.582204/full |
 | R68 | *10-4: Optimizing Photon-to-Photon Latency in MR Headset Video See-Through: Design Guidelines and Tuning Strategies* | SID Digest | 2025 | 3 | https://sid.org/Portals/sid/Files/SID-Digest/docs/10-4.pdf |
 
@@ -135,3 +135,70 @@ Every URL above was fetched during this project. Every numeric claim in
 `reports/dl-in-ar-deep-research.md` traces to an ID in this list and to a specific table, figure
 or section named in the corresponding file under `workspace/evidence/`. Figures that could not be
 verified are marked `[UNVERIFIED]` in the body and are enumerated in §7 of the report.
+
+## L. Sources added in the first follow-up
+
+These entries support the [first source checks](primary-source-follow-up.md). Section J describes coverage in the original survey.
+
+| ID | Reference | Venue / Publisher | Year | Tier | URL |
+|---|---|---|---|---|---|
+| R73 | Lipson, Teed, Deng. *Deep Patch Visual SLAM* (proceedings version) | ECCV 2024, DOI 10.1007/978-3-031-72627-9_24 | 2024 | 1 | https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00272.pdf |
+| R74 | Teed, Deng. *DROID-SLAM* (official repository) | Princeton Vision and Learning Lab | 2021 (live) | 2 | https://github.com/princeton-vl/DROID-SLAM |
+| R75 | Iandola et al. *SqueezeMe: Mobile-Ready Distillation of Gaussian Full-Body Avatars* | SIGGRAPH 2025, author manuscript v4 | 2025 | 2 | https://arxiv.org/html/2412.15171v4 |
+| R76 | Meta. *Render scale* | Meta Horizon OS Developers | 2026 | 1 | https://developers.meta.com/vr/essentials/render-scale/ |
+| R77 | Godden, Steedman, Pan. *Robotic Characterization of Markerless Hand-Tracking on Meta Quest Pro and Quest 3 Virtual Reality Headsets* | IEEE Transactions on Visualization and Computer Graphics 31(5), abstract via PubMed | 2025 | 1 | https://pubmed.ncbi.nlm.nih.gov/40053653/ |
+| R78 | Huang et al. *The eye-tracking accuracy of Apple Vision Pro and its impact on perceived usability* | Virtual Reality 30, 181 | 2026 | 1 | https://link.springer.com/article/10.1007/s10055-026-01442-y |
+| R79 | Meta. *Thermal management* | Meta Horizon OS Developers | 2026 | 1 | https://developers.meta.com/vr/essentials/thermal/ |
+| R80 | Li et al. *Tiny but Mighty: A Software-Hardware Co-Design Approach for Efficient Multimodal Inference on Battery-Powered Small Devices* (Nanomind, proceedings PDF) | ICLR 2026 | 2026 | 1 | https://proceedings.iclr.cc/paper_files/paper/2026/file/b20260e3e1bd7ea108831925d65ce0a6-Paper-Conference.pdf |
+
+## M. Model training and parameter optimisation
+
+Sources for the [training follow-up](model-training-and-optimization.md), fetched 2026-11-29.
+
+| ID | Reference | Venue / Publisher | Year | Tier | URL |
+|---|---|---|---|---|---|
+| R81 | Zhou et al. *EdgeTAM: On-Device Track Anything Model* (proceedings) | CVPR, pp. 13832–13842 | 2025 | 1 | https://openaccess.thecvf.com/content/CVPR2025/papers/Zhou_EdgeTAM_On-Device_Track_Anything_Model_CVPR_2025_paper.pdf |
+| R82 | Carion et al. *SAM 3: Segment Anything with Concepts* | ICLR | 2026 | 1 | https://proceedings.iclr.cc/paper_files/paper/2026/hash/e0982cbc81401df3430ee1ff780dc7a2-Abstract-Conference.html |
+| R83 | Wang, Chen, Karaev, Vedaldi, Rupprecht, Novotny. *VGGT: Visual Geometry Grounded Transformer* | CVPR, pp. 5294–5306 | 2025 | 1 | https://openaccess.thecvf.com/content/CVPR2025/html/Wang_VGGT_Visual_Geometry_Grounded_Transformer_CVPR_2025_paper.html |
+| R84 | Zhuo, Zheng, Guo, Wu, Zhou, Lu. *Streaming Visual Geometry Transformer* | ICLR | 2026 | 1 | [Conference PDF](https://openreview.net/pdf/e3d00dcbec8beea282c0cafcda802015d8d11c6b.pdf), [author manuscript v2](https://arxiv.org/html/2507.11539v2) |
+| R85 | Kang, Li, Zhang, Chen. *Linear-Time Online Visual Geometry Transformer with Hybrid Architecture* | arXiv preprint v1 | 2026 | 2 | https://arxiv.org/html/2611.33650v1 |
+| R86 | Peng, Xu, Zeng, Xie, Tian, Shen. *Parameter Efficient Fine-tuning via Cross Block Orchestration for Segment Anything* | CVPR | 2024 | 1 | https://openaccess.thecvf.com/content/CVPR2024/papers/Peng_Parameter_Efficient_Fine-tuning_via_Cross_Block_Orchestration_for_Segment_Anything_CVPR_2024_paper.pdf |
+| R87 | Cai, Gan, Wang, Zhang, Han. *Once for All: Train One Network and Specialize it for Efficient Deployment* | ICLR | 2020 | 1 | https://openreview.net/references/pdf?id=fP6PibLfO |
+| R88 | Wu, Judd, Zhang, Isaev, Micikevicius. *Integer Quantization for Deep Learning Inference: Principles and Empirical Evaluation* | arXiv author preprint | 2020 | 2 | https://arxiv.org/pdf/2004.09602 |
+| R89 | Vasu et al. *FastVLM: Efficient Vision Encoding for Vision Language Models* | CVPR, pp. 19769–19780 | 2025 | 1 | https://openaccess.thecvf.com/content/CVPR2025/papers/Vasu_FastVLM_Efficient_Vision_Encoding_for_Vision_Language_Models_CVPR_2025_paper.pdf |
+| R90 | Choi, Miles, Potamias, Elezi, Deng, Zafeiriou. *Do You See What I Am Pointing At? Gesture-Based Egocentric Video Question Answering* | CVPR, pp. 18534–18544 | 2026 | 1 | https://openaccess.thecvf.com/content/CVPR2026/papers/Choi_Do_You_See_What_I_Am_Pointing_At_Gesture-Based_Egocentric_CVPR_2026_paper.pdf |
+| R91 | Li, Jamieson, DeSalvo, Rostamizadeh, Talwalkar. *Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization* | JMLR 18(185) | 2018 | 1 | https://jmlr.org/papers/v18/16-558.html |
+| R92 | Wang et al. *VGGT example training configuration* | Official project repository | 2025 (live) | 2 | https://github.com/facebookresearch/vggt/blob/main/training/config/default.yaml |
+| R93 | Vasu et al. *FastVLM: Efficient Vision Encoding for Vision Language Models, supplementary material* | CVPR | 2025 | 1 | https://openaccess.thecvf.com/content/CVPR2025/supplemental/Vasu_FastVLM_Efficient_Vision_CVPR_2025_supplemental.pdf |
+| R94 | Wang et al. *VGGT: Visual Geometry Grounded Transformer, supplementary material* | CVPR | 2025 | 1 | [CVF supplement](https://openaccess.thecvf.com/content/CVPR2025/supplemental/Wang_VGGT_Visual_Geometry_CVPR_2025_supplemental.pdf), [author copy with supplement](https://jytime.github.io/data/VGGT_CVPR25.pdf) |
+
+## N. Architecture decision and released artifacts
+
+Sources for the [architecture decision](ar-model-architecture-decision.md), fetched 2026-11-29.
+
+| ID | Reference | Venue / Publisher | Year | Tier | URL |
+|---|---|---|---|---|---|
+| R95 | Meta. *Depth API Overview for Unity* | Meta Horizon OS Developers | 2026 | 1 | https://developers.meta.com/vr/documentation/unity/unity-depthapi-overview/ |
+| R96 | Meta. *Getting Started with Passthrough Camera API in Unity* | Meta Horizon OS Developers | 2026 | 1 | https://developers.meta.com/vr/documentation/unity/unity-pca-documentation/ |
+| R97 | Meta. *Unity Inference Engine For On-Device ML/CV Models* | Meta Horizon OS Developers | 2026 | 1 | https://developers.meta.com/vr/documentation/unity/unity-pca-sentis/ |
+| R98 | Khronos OpenXR Working Group. *The OpenXR Specification*, 1.1 | Khronos Group | 2026 (live) | 1 | https://registry.khronos.org/OpenXR/specs/1.1-khr/html/xrspec.html |
+| R99 | Depth Anything authors. *Depth-Anything-V2-Metric-Hypersim-Small* | Official model card | 2024 | 2 | https://huggingface.co/depth-anything/Depth-Anything-V2-Metric-Hypersim-Small |
+| R100 | Depth Anything authors. *Depth Anything V2 metric depth training entry point* | Official repository | 2024 (live) | 2 | https://github.com/DepthAnything/Depth-Anything-V2/blob/main/metric_depth/train.py |
+| R101 | Wofk, Ma, Yang, Karaman, Sze. *FastDepth: Fast Monocular Depth Estimation on Embedded Systems* | ICRA, author manuscript | 2019 | 2 | https://arxiv.org/html/1903.03273 |
+| R102 | Qualcomm. *EdgeTAM deployment artifacts and component profiles* | Qualcomm AI Hub model card | 2026 (live) | 2 | https://huggingface.co/qualcomm/EdgeTAM |
+| R103 | Cheng et al. *Cutie training documentation* | Official repository | 2024 (live) | 2 | https://github.com/hkchengrex/Cutie/blob/main/docs/TRAINING.md |
+| R104 | PyTorch. *lraspp_mobilenet_v3_large* | TorchVision documentation | 2026 (live) | 1 | https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.segmentation.lraspp_mobilenet_v3_large.html |
+| R105 | Apple. *FastVLM-0.5B* | Official model card | 2025 (live) | 2 | https://huggingface.co/apple/FastVLM-0.5B |
+| R106 | Wofk et al. *FastDepth implementation and pretrained model notes* | Official repository | 2019 | 2 | https://github.com/dwofk/fast-depth |
+| R107 | Qualcomm. *EdgeTAM reference video app* | Qualcomm AI Hub Models | 2026 (live) | 2 | https://github.com/qualcomm/ai-hub-models/blob/main/src/qai_hub_models/models/edgetam/app.py |
+| R108 | Cheng et al. *Cutie v1.0 pretrained models* | Official release | 2024 | 2 | https://github.com/hkchengrex/Cutie/releases/tag/v1.0 |
+| R109 | Zhang, Cai, Han. *EfficientViT-SAM model, training and deployment notes* | Official repository, CVPR Workshops companion | 2024 (live) | 2 | https://github.com/mit-han-lab/efficientvit/blob/master/applications/efficientvit_sam/README.md |
+| R110 | Meta. *OpenXR Depth API Overview* | Meta Horizon OS Developers | 2026 (live) | 1 | https://developers.meta.com/vr/documentation/native/android/mobile-depth/ |
+| R111 | Unity. *Quantize a model*, Inference Engine 2.4 | Unity package documentation | 2026 (live) | 1 | https://docs.unity3d.com/Packages/com.unity.ai.inference@2.4/manual/quantize-a-model.html |
+| R112 | Cheng. *Cutie for the browser (ONNX)* | Author model card and export notes | 2026 (live) | 2 | https://huggingface.co/hkchengrex/Cutie-onnx/blob/main/README.md |
+| R113 | Depth Anything authors. *Hypersim data loading and depth conversion* | Official repository | 2024 (live) | 2 | https://github.com/DepthAnything/Depth-Anything-V2/blob/main/metric_depth/dataset/hypersim.py |
+| R114 | Meta. *Spatial Anchors* | Meta Horizon OS Developers | 2026 | 1 | https://developers.meta.com/vr/documentation/unity/unity-spatial-anchors-persist-content/ |
+| R115 | Cheng et al. *Cutie inference loop and memory updates* | Official repository | 2024 (live) | 2 | https://github.com/hkchengrex/Cutie/blob/main/cutie/inference/inference_core.py |
+| R116 | Cheng et al. *Cutie training configuration* | Official repository | 2024 (live) | 2 | https://github.com/hkchengrex/Cutie/blob/main/cutie/config/train_config.yaml |
+| R117 | Cheng et al. *Cutie video object segmentation dataset loader and sampler* | Official repository | 2024 (live) | 2 | https://github.com/hkchengrex/Cutie/blob/main/cutie/dataset/vos_dataset.py |
+| R118 | Depth Anything authors. *Depth Anything V2 metric model and preprocessing* | Official repository | 2024 (live) | 2 | https://github.com/DepthAnything/Depth-Anything-V2/blob/main/metric_depth/depth_anything_v2/dpt.py |
